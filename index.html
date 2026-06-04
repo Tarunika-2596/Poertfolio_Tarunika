@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tarunika B — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-bar" id="loaderBar"></div>
+    <div class="loader-text" id="loaderText">Initializing<span class="ldots">...</span></div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#" class="nav-brand">TB<span class="nav-dot">.</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Stack</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="nav-status"><span class="blink-dot"></span>Open to work</span>
+      <button class="burger" id="burger">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════ HERO ══════ -->
+  <header id="hero">
+
+    <div class="hero-grid">
+
+      <!-- left col -->
+      <div class="hg-left">
+        <div class="hero-index">[ 01 ]</div>
+        <h1 class="hero-title">
+          <span class="ht-line">Tarunika.B</span>
+        </h1>
+        <div class="hero-role-row">
+          <div class="role-pill">Full‑Stack Dev</div>
+          <div class="role-pill rp2">AI Builder</div>
+          <div class="role-pill rp3">Hack Champion</div>
+        </div>
+        <p class="hero-tagline">I build web apps that think.<br/>CSE @ Sri Eshwar · 2024–2028</p>
+        <div class="hero-cta-row">
+          <a href="#work" class="cta-main">View Work <i class="fas fa-arrow-down-long"></i></a>
+          <a href="mailto:tarunika.b2024cse@sece.ac.in" class="cta-ghost">Email me</a>
+          <button class="cta-resume" id="resumeBtn"><i class="fas fa-file-lines"></i> Resume</button>
+        </div>
+      </div>
+
+      <!-- center — photo -->
+      <div class="hg-center">
+        <div class="photo-container">
+          <img src="WhatsApp Image 2025-08-14 at 15.56.56_27e9f556.jpg" alt="Tarunika B" class="hero-img" id="heroImg"
+               onerror="this.style.display='none';document.getElementById('imgFallback').style.display='flex'"/>
+          <div class="img-fallback" id="imgFallback"><i class="fas fa-user"></i></div>
+          <div class="photo-label">Tarunika B · CSE</div>
+          <div class="photo-corner tl"></div>
+          <div class="photo-corner tr"></div>
+          <div class="photo-corner bl"></div>
+          <div class="photo-corner br"></div>
+        </div>
+      </div>
+
+      <!-- right col -->
+      <div class="hg-right">
+        <div class="terminal-card">
+          <div class="tc-bar"><span></span><span></span><span></span></div>
+          <div class="tc-body" id="termBody">
+            <p><span class="tc-prompt">~</span> <span class="tc-cmd" id="termCmd"></span><span class="tc-cursor">█</span></p>
+          </div>
+        </div>
+        <div class="hero-numbers">
+          <div class="hn-item">
+            <span class="hn-val">8.19</span>
+            <span class="hn-key">CGPA</span>
+          </div>
+          <div class="hn-item">
+            <span class="hn-val">150+</span>
+            <span class="hn-key">Leetcode</span>
+          </div>
+          <div class="hn-item">
+            <span class="hn-val">6+</span>
+            <span class="hn-key">Hackathons</span>
+          </div>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/Tarunika-2596" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/tarunika-b-ab0846333/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://leetcode.com/u/Tarunika_B/" target="_blank"><i class="fas fa-code"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ticker -->
+    <div class="hero-ticker">
+      <div class="ticker-inner">
+        <span>FULL STACK</span><span class="tx">✶</span>
+        <span>AI & NLP</span><span class="tx">✶</span>
+        <span>MERN STACK</span><span class="tx">✶</span>
+        <span>HACKATHON WINNER</span><span class="tx">✶</span>
+        <span>OPEN SOURCE</span><span class="tx">✶</span>
+        <span>LEETCODE 130+</span><span class="tx">✶</span>
+        <span>FULL STACK</span><span class="tx">✶</span>
+        <span>AI & NLP</span><span class="tx">✶</span>
+        <span>MERN STACK</span><span class="tx">✶</span>
+        <span>HACKATHON WINNER</span><span class="tx">✶</span>
+        <span>OPEN SOURCE</span><span class="tx">✶</span>
+        <span>LEETCODE 150+</span><span class="tx">✶</span>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- ══════ WORK ══════ -->
+  <section id="work">
+    <div class="section-header">
+      <span class="sec-tag">[ 02 ] SELECTED WORK</span>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="work-list">
+
+      <div class="work-item wi-reveal" data-num="001">
+        <div class="wi-left">
+          <span class="wi-num">001</span>
+          <div class="wi-tags">
+            <span>React</span><span>Three.js</span><span>Socket.io</span><span>Node.js</span><span>MongoDB</span>
+          </div>
+        </div>
+        <div class="wi-center">
+          <h3>HearAid</h3>
+          <p>Real-time speech → 3D sign language. Maps phonemes to (x,y,z) hand coordinates, enabling inclusive communication between hearing and deaf individuals. Won 4× Project Presentation Awards.</p>
+          <div class="wi-meta">
+            <span><i class="fas fa-calendar"></i> Feb 2026</span>
+            <span><i class="fas fa-trophy"></i> 4× Award Winner</span>
+          </div>
+        </div>
+        <div class="wi-right">
+          <a href="https://github.com/Tarunika-2596" target="_blank" class="wi-btn"><i class="fab fa-github"></i> Code</a>
+          <div class="wi-icon">🤟</div>
+        </div>
+      </div>
+
+      <div class="work-item wi-reveal" data-num="002">
+        <div class="wi-left">
+          <span class="wi-num">002</span>
+          <div class="wi-tags">
+            <span>Python</span><span>Flask</span><span>NLP</span><span>Diffusion</span><span>FFmpeg</span>
+          </div>
+        </div>
+        <div class="wi-center">
+          <h3>Cartoon Movie Generator</h3>
+          <p>End-to-end AI pipeline: story text → NLP scene extraction → diffusion model frames → TTS narration → FFmpeg video assembly. Fully automated cartoon generation engine.</p>
+          <div class="wi-meta">
+            <span><i class="fas fa-calendar"></i> Aug 2025</span>
+            <span><i class="fas fa-brain"></i> AI Pipeline</span>
+          </div>
+        </div>
+        <div class="wi-right">
+          <a href="https://github.com/Tarunika-2596" target="_blank" class="wi-btn"><i class="fab fa-github"></i> Code</a>
+          <div class="wi-icon">🎬</div>
+        </div>
+      </div>
+
+      <div class="work-item wi-reveal" data-num="003">
+        <div class="wi-left">
+          <span class="wi-num">003</span>
+          <div class="wi-tags">
+            <span>Django</span><span>Python</span><span>SQLite</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <div class="wi-center">
+          <h3>Birthday Reminder</h3>
+          <p>Full CRUD Django web app with a dedicated Today's Birthdays section, SQLite via Django ORM, form validation and a clean mobile-responsive UI built from scratch.</p>
+          <div class="wi-meta">
+            <span><i class="fas fa-calendar"></i> Mar 2025</span>
+            <span><i class="fas fa-database"></i> Full Stack</span>
+          </div>
+        </div>
+        <div class="wi-right">
+          <a href="https://github.com/Tarunika-2596" target="_blank" class="wi-btn"><i class="fab fa-github"></i> Code</a>
+          <div class="wi-icon">🎂</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════ ABOUT + INTERNSHIP ══════ -->
+  <section id="about" class="about-section">
+    <div class="about-grid">
+
+      <div class="ag-bio wi-reveal">
+        <span class="sec-tag">[ 03 ] ABOUT</span>
+        <h2>Who I am</h2>
+        <p>I'm Tarunika B — a Computer Science student obsessed with building things that actually work in the real world. I combine full-stack engineering with AI/ML to create products that solve real problems.</p>
+        <p>Beyond code, I compete in hackathons, mentoring peers, and grinding LeetCode. Multiple national hackathon wins, an IEEE award, and an internship building production-grade systems.</p>
+        <div class="bio-links">
+          <a href="https://www.linkedin.com/in/tarunika-b-ab0846333/" target="_blank" class="bio-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          <a href="https://github.com/Tarunika-2596 " target="_blank" class="bio-link"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://leetcode.com/u/Tarunika_B/" target="_blank" class="bio-link"><i class="fas fa-code"></i> LeetCode</a>
+        </div>
+      </div>
+
+      <div class="ag-edu wi-reveal">
+        <span class="sec-tag">Education</span>
+        <div class="edu-list">
+          <div class="edu-row current-edu">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>B.E. Computer Science</h4>
+              <p>Sri Eshwar College of Engineering</p>
+              <span>2024–2028 · CGPA <strong>8.19</strong></span>
+            </div>
+          </div>
+          <div class="edu-row">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>Higher Secondary (12th)</h4>
+              <p>Vishwa Sishya Vidyodaya School</p>
+              <span>2023–24 · <strong>88%</strong></span>
+            </div>
+          </div>
+          <div class="edu-row">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>Secondary (10th)</h4>
+              <p>Vishwa Sishya Vidyodaya School</p>
+              <span>2021–22 · <strong>85%</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ag-intern wi-reveal">
+        <span class="sec-tag">[ 04 ] EXPERIENCE</span>
+        <div class="intern-block">
+          <div class="ib-top">
+            <div>
+              <h3>MERN Stack Development Intern</h3>
+              <p class="ib-company">InterAptitude · HemGuru</p>
+            </div>
+            <span class="ib-date">Dec 2025</span>
+          </div>
+          <p class="ib-desc">One-month internship building a full-stack Movie Booking System. Gained real production experience across frontend, backend, cloud, and AI integrations.</p>
+          <div class="ib-stack">
+            <span>MongoDB</span><span>Express</span><span>React</span>
+            <span>Node.js</span><span>AWS EC2</span><span>Flowise</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════ SKILLS ══════ -->
+  <section id="skills" class="skills-section">
+    <div class="section-header">
+      <span class="sec-tag">[ 05 ] TECH STACK</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="sk-group wi-reveal">
+        <h4 class="sk-head"><span class="sk-num">01</span> Languages</h4>
+        <div class="sk-pills">
+          <span class="skp a">Python</span><span class="skp b">JavaScript</span>
+          <span class="skp c">Java</span><span class="skp a">C++</span>
+          <span class="skp b">C</span><span class="skp c">HTML</span><span class="skp a">CSS</span>
+        </div>
+      </div>
+      <div class="sk-group wi-reveal">
+        <h4 class="sk-head"><span class="sk-num">02</span> Frameworks</h4>
+        <div class="sk-pills">
+          <span class="skp b">ReactJS</span><span class="skp c">Node.js</span>
+          <span class="skp a">Express</span><span class="skp b">Django</span>
+          <span class="skp c">Flask</span><span class="skp a">Tailwind</span>
+          <span class="skp b">Spring Boot</span>
+        </div>
+      </div>
+      <div class="sk-group wi-reveal">
+        <h4 class="sk-head"><span class="sk-num">03</span> Database & Cloud</h4>
+        <div class="sk-pills">
+          <span class="skp c">MongoDB</span><span class="skp a">MySQL</span>
+          <span class="skp b">SQLite</span><span class="skp c">AWS EC2</span>
+          <span class="skp a">Vercel</span><span class="skp b">Netlify</span>
+        </div>
+      </div>
+      <div class="sk-group wi-reveal">
+        <h4 class="sk-head"><span class="sk-num">04</span> Tools & Concepts</h4>
+        <div class="sk-pills">
+          <span class="skp a">Git</span><span class="skp b">GitHub</span>
+          <span class="skp c">Postman</span><span class="skp a">DSA</span>
+          <span class="skp b">OOP</span><span class="skp c">DBMS</span>
+          <span class="skp a">REST APIs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ AWARDS ══════ -->
+  <section id="awards" class="awards-section">
+    <div class="section-header">
+      <span class="sec-tag">[ 06 ] RECOGNITION</span>
+      <h2>Awards & Certs</h2>
+    </div>
+
+    <div class="awards-layout">
+
+      <div class="awards-col wi-reveal">
+        <h4 class="col-head">Hackathons</h4>
+        <div class="award-cards">
+          <div class="award-card ac-gold">
+            <span class="ac-badge">🏆 Winner</span>
+            <h5>Melinia'26 Flagship Hackathon</h5>
+            <p>Rs. 10,000 Prize · 2026</p>
+          </div>
+          <div class="award-card ac-gold">
+            <span class="ac-badge">🏆 Winner</span>
+            <h5>WIE Hacks 2026 — IEEE</h5>
+            <p>2026</p>
+          </div>
+          <div class="award-card ac-gold">
+            <span class="ac-badge">🥇 4× Winner</span>
+            <h5>Project Presentation (HearAid)</h5>
+            <p>2026</p>
+          </div>
+          <div class="award-card ac-silver">
+            <span class="ac-badge">🥈 Runner-up</span>
+            <h5>SkillAwake MSME Hackathon</h5>
+            <p>2026</p>
+          </div>
+          <div class="award-card ac-blue">
+            <span class="ac-badge">🎯 Finalist</span>
+            <h5>Adya AI Hack-N-Thon</h5>
+            <p>2026</p>
+          </div>
+          <div class="award-card ac-blue">
+            <span class="ac-badge">Top 50/300</span>
+            <h5>Hack The Horizon — ATHLIXURE</h5>
+            <p>2026</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="awards-col wi-reveal">
+        <h4 class="col-head">Certifications</h4>
+        <div class="cert-list">
+          <div class="cert-row"><span class="cr-src udemy">Udemy</span><span>DSA in C & C++</span></div>
+          <div class="cert-row"><span class="cr-src udemy">Udemy</span><span>Python MasterClass</span></div>
+          <div class="cert-row"><span class="cr-src oracle">Oracle</span><span>Java Programming Badge</span></div>
+          <div class="cert-row"><span class="cr-src udemy">Udemy</span><span>Complete Java Programming</span></div>
+          <div class="cert-row"><span class="cr-src hr">HackerRank</span><span>SQL — Basic to Advanced</span></div>
+          <div class="cert-row"><span class="cr-src udemy">Udemy</span><span>Modern MERN Stack</span></div>
+        </div>
+
+        <h4 class="col-head" style="margin-top:2rem">Profiles</h4>
+        <div class="profile-row">
+          <a href="https://leetcode.com/u/Tarunika_B/" target="_blank" class="pr-card">
+            <i class="fas fa-code"></i>
+            <div><strong>LeetCode</strong><span>130+ solved · Global rank 1,482,631</span></div>
+            <i class="fas fa-external-link-alt pr-ext"></i>
+          </a>
+          <a href="https://github.com/Tarunika-2596" target="_blank" class="pr-card">
+            <i class="fab fa-github"></i>
+            <div><strong>GitHub</strong><span>Projects & open source</span></div>
+            <i class="fas fa-external-link-alt pr-ext"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/tarunika-b-ab0846333/" target="_blank" class="pr-card">
+            <i class="fab fa-linkedin-in"></i>
+            <div><strong>LinkedIn</strong><span>Let's connect</span></div>
+            <i class="fas fa-external-link-alt pr-ext"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════ CONTACT ══════ -->
+  <section id="contact" class="contact-section">
+    <div class="contact-inner">
+      <div class="ci-left wi-reveal">
+        <span class="sec-tag">[ 07 ] LET'S TALK</span>
+        <h2 class="contact-heading">Got a project<br/>in mind<span class="ch-dot">?</span></h2>
+        <p>I'm always open to interesting work — internships, collaborations, freelance, or just geeking out over tech.</p>
+        <div class="contact-info">
+          <a href="tel:8248039422" class="ci-link"><i class="fas fa-phone"></i>+91 82480 39422</a>
+          <a href="mailto:tarunika.b2024cse@sece.ac.in" class="ci-link"><i class="fas fa-envelope"></i>tarunika.b2024cse@sece.ac.in</a>
+        </div>
+      </div>
+      <form class="contact-form wi-reveal" id="contactForm">
+        <div class="cf-row">
+          <div class="cf-field">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" required/>
+          </div>
+          <div class="cf-field">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required/>
+          </div>
+        </div>
+        <div class="cf-field">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="cf-btn">
+          <span>Send it</span> <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="ft-left">
+      <span class="ft-logo">TB<span>.</span></span>
+      <span>© 2025 Tarunika B. All rights reserved.</span>
+    </div>
+    <div class="ft-right">
+      <a href="https://www.linkedin.com/in/tarunika-b-ab0846333/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/Tarunika-2596" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:tarunika.b2024cse@sece.ac.in"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <!-- RESUME MODAL -->
+  <div class="resume-modal" id="resumeModal">
+    <div class="rm-backdrop" id="rmBackdrop"></div>
+    <div class="rm-box">
+      <div class="rm-header">
+        <div class="rm-title"><i class="fas fa-file-lines"></i> Tarunika B — Resume</div>
+        <div class="rm-actions">
+          <a href="Tarunika Resume.pdf.pdf" download="Tarunika_B_Resume.pdf" class="rm-download"><i class="fas fa-download"></i> Download</a>
+          <button class="rm-close" id="rmClose"><i class="fas fa-xmark"></i></button>
+        </div>
+      </div>
+      <div class="rm-body">
+        <iframe src="Tarunika Resume.pdf.pdf" id="resumeFrame" title="Tarunika B Resume"></iframe>
+        <div class="rm-fallback" id="rmFallback">
+          <i class="fas fa-file-pdf"></i>
+          <p>PDF preview not available in this browser.</p>
+          <a href="Tarunika Resume.pdf.pdf" download="Tarunika_B_Resume.pdf" class="cta-main" style="margin-top:1rem"><i class="fas fa-download"></i> Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
